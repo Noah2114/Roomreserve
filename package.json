@@ -1,0 +1,14 @@
+{
+  "name": "roomreserve",
+  "version": "1.0.0",
+  "description": "Hotel room booking system",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.0",
+    "express-session": "^1.17.3"
+  }
+}
